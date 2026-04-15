@@ -1,0 +1,16 @@
+# Keil build artifacts
+*.HEX
+*.hex
+*.LST
+*.OBJ
+*.ABS
+*.M51
+*.lib
+log
+tlog
+
+# Keil project files (optional — remove these lines if you want to include them)
+*.uvproj
+*.uvopt
+*.uvprojx
+*.uvoptx
